@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/ProductAPI.slnx/DesignTimeBuild/.dtbcache.v2
+/.vs/ProjectEvaluation/productapi.strings.v10.bin
+/.vs/ProjectEvaluation/productapi.projects.v10.bin
+*.bin
+/.vs/ProductAPI.slnx/v18/.suo
+/.vs/ProductAPI.slnx/v18
